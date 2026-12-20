@@ -1,0 +1,7 @@
+{
+  "appId": "com.liquidglass.dongho",
+  "appName": "Đồng hồ",
+  "webDir": "www",
+  "android": { "allowMixedContent": false, "backgroundColor": "#04050e" },
+  "plugins": { "LocalNotifications": { "smallIcon": "ic_stat_clock", "iconColor": "#5aa2ff" } }
+}
